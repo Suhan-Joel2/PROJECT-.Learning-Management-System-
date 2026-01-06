@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini LMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mini Learning Management System</h1>
+    </header>
+
+    <main>
+        <!-- Course Creation Section -->
+        <section id="course-section">
+            <h2>Create Course</h2>
+            <input type="text" id="course-name" placeholder="Course Name">
+            <input type="text" id="lesson-name" placeholder="Lesson Name">
+            <button onclick="addLesson()">Add Lesson</button>
+            <ul id="course-list"></ul>
+        </section>
+
+        <!-- Video / File Section -->
+        <section id="video-section">
+            <h2>Upload Lesson Video</h2>
+            <input type="file" id="video-file">
+            <button onclick="uploadVideo()">Upload</button>
+            <p id="upload-status"></p>
+        </section>
+
+        <!-- Progress Tracking -->
+        <section id="progress-section">
+            <h2>Student Progress</h2>
+            <button onclick="showProgress()">Show Progress</button>
+            <ul id="progress-list"></ul>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section">
+            <h2>Quiz</h2>
+            <p>What is HTML?</p>
+            <input type="radio" name="q1" value="1"> Programming Language<br>
+            <input type="radio" name="q1" value="2"> Markup Language<br>
+            <input type="radio" name="q1" value="3"> Database<br>
+            <button onclick="checkQuiz()">Submit Quiz</button>
+            <p id="quiz-result"></p>
+        </section>
+
+        <!-- Certificate -->
+        <section id="certificate-section">
+            <h2>Certificate</h2>
+            <button onclick="generateCertificate()">Generate Certificate</button>
+            <p id="certificate"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
